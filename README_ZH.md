@@ -273,9 +273,9 @@ build.bat
 
 ### 下载构建包
 
-- [下载 `OpenSteamTool-傻瓜管理器.zip`](https://github.com/super-lsp/OpenSteamTool/releases/download/manager-gui-v1.0.0-zh/OpenSteamTool-%E5%82%BB%E7%93%9C%E7%AE%A1%E7%90%86%E5%99%A8.zip)
+- [下载 `OpenSteamTool-Manager-v1.0.0-zh.zip`](https://github.com/super-lsp/OpenSteamTool/releases/download/manager-gui-v1.0.0-zh/OpenSteamTool-Manager-v1.0.0-zh.zip)（GitHub 附件使用 ASCII 名，解压目录仍为 `opensteamtool-manager`）
 - 发布页：[`manager-gui-v1.0.0-zh`](https://github.com/super-lsp/OpenSteamTool/releases/tag/manager-gui-v1.0.0-zh)
-- 压缩包 SHA-256：`27dfbb0e37aae0115e2ceb4b31549a5fa56450690dcda252484141a3238e95a7`
+- 压缩包 SHA-256：`29c6228aaf2edee597036c9b8693a43aac7c75e986d6ea05b81e4d8bd8870f27`
 - 源代码分支：[`feat/gui-manager-zh`](https://github.com/super-lsp/OpenSteamTool/tree/feat/gui-manager-zh)，目录 `tools/manager-zh/`。
 
 ### 界面与功能
