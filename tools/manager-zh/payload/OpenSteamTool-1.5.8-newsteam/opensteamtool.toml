@@ -1,0 +1,11 @@
+# OpenSteamTool configuration — 修复新版 Steam 的 IPC/pattern 数据源（2026-12-16）
+# 官方 OpenSteam001/steam-monitor 尚未收录当前 Steam 版本，改用 Fluent 作者维护的
+# huanyuejue/steam-monitor（数据格式与 OpenSteamTool 1.4.8 完全一致）。
+
+[manifest]
+# 国内推荐 wudrm（测速快且可用）
+url = "wudrm"
+
+[remote]
+# 自定义元数据镜像（必须包含 {channel}/{component}/{sha256} 占位符）
+url_template = "https://raw.githubusercontent.com/huanyuejue/steam-monitor/main/{channel}/{component}/{sha256}.toml"
