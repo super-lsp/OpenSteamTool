@@ -267,5 +267,32 @@ build.bat
 - Debug：`build/Debug/OpenSteamTool.dll`、`build/Debug/dwmapi.dll`、`build/Debug/xinput1_4.dll`
 - Release：`build/Release/OpenSteamTool.dll`、`build/Release/dwmapi.dll`、`build/Release/xinput1_4.dll`
 
+## 中文图形傻瓜管理器（Windows）
+
+本 Fork 保留 OpenSteamTool 原有 C++ 核心与构建方式不变，在 [`tools/manager-zh/`](tools/manager-zh/README.md) 新增了面向普通 Windows 用户的中文图形管理器，适合不想记命令行、不想自己编译的使用者。
+
+### 下载构建包
+
+- [下载 `OpenSteamTool-傻瓜管理器.zip`](https://github.com/super-lsp/OpenSteamTool/releases/download/manager-gui-v1.0.0-zh/OpenSteamTool-%E5%82%BB%E7%93%9C%E7%AE%A1%E7%90%86%E5%99%A8.zip)
+- 发布页：[`manager-gui-v1.0.0-zh`](https://github.com/super-lsp/OpenSteamTool/releases/tag/manager-gui-v1.0.0-zh)
+- 压缩包 SHA-256：`27dfbb0e37aae0115e2ceb4b31549a5fa56450690dcda252484141a3238e95a7`
+- 源代码分支：[`feat/gui-manager-zh`](https://github.com/super-lsp/OpenSteamTool/tree/feat/gui-manager-zh)，目录 `tools/manager-zh/`。
+
+### 界面与功能
+
+- 深色中文 WinForms 图形界面：默认双击 `一键管理OpenSteamTool.cmd` 即可打开；原数字菜单保留在 `命令行版.cmd`。
+- **一个主开关管理日常使用**：`使用中`（青色 ON）→ 确认后暂停为 `已暂停 · 可恢复`（灰色 OFF，文件改名为 `.off`，可随时恢复）。取消确认时开关自动弹回，不修改任何文件。
+- 次级维护按钮：`检查并修复组件`、`检查 / 补齐适配数据`（当前 Steam 三份 pattern/IPC TOML，齐全时不联网）。
+- 红色危险操作 `彻底卸载并移除…`：仅已安装时可用，与“暂停使用”明确区分；删除前把活动/暂停文件、配置、缓存和日志备份到本机 `%LOCALAPPDATA%\OpenSteamToolManager\backups\remove-时间戳`，再清理 Steam 目录中的 OpenSteamTool 文件、`opensteamtool.toml` 与缓存目录。
+- 显示 Steam 版本/目录/进程、组件版本、当前入口、启用文件、暂停保留文件、元数据源、Steam 指纹、缓存数量、内置负载校验状态。
+- 修改操作默认焦点在“否”；Steam 运行且没有游戏时自动正常关闭并在完成后重启。检测到 Phasmophobia 运行时锁定修改操作。
+- 保留原有备份、UAC 按需提权、游戏运行保护；不修改 Lua 清单、游戏文件或账号配置。
+
+### 实测与构建来源
+
+- 在 Windows x64、Steam `11.23.65.88` 上验证：主开关取消回弹、暂停/恢复真实 `.off` 哈希往返、适配检查、检查修复、彻底移除（Steam 目录零残留）→ 再由 GUI 修复恢复全部哈希。
+- `tools/manager-zh/payload/` 内置自构建 OpenSteamTool `1.5.8`（新版 Steam 诊断版）及适配缓存；`VALIDATION.md` 与 `validation_logs/` 保存实测记录。
+- 此管理器是本 Fork 新增的辅助部署前端，不是上游原始 Release 的组成部分；上游核心源码和许可证见仓库根目录。
+
 ## 免责声明
 本项目仅供研究和教育目的使用。你负责遵守当地法律、平台服务条款和软件许可证。
