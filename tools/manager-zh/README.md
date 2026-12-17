@@ -6,7 +6,7 @@
 
 ## 下载构建包与源码位置
 
-- 直接下载已经构建好的压缩包：打开 [Fork 仓库的 Releases 页面](https://github.com/super-lsp/OpenSteamTool/releases)，选择标签 `manager-gui-v1.0.0-zh`，下载附件 `OpenSteamTool-傻瓜管理器.zip`。
+- 直接下载已经构建好的压缩包：打开 [Fork 仓库的 Releases 页面](https://github.com/super-lsp/OpenSteamTool/releases)，选择标签 `manager-gui-v1.0.0-zh`，下载附件 [`OpenSteamTool-Manager-v1.0.0-zh.zip`](https://github.com/super-lsp/OpenSteamTool/releases/download/manager-gui-v1.0.0-zh/OpenSteamTool-Manager-v1.0.0-zh.zip)。GitHub Releases 附件名为了兼容性使用 ASCII；它和本地中文文件名的 `OpenSteamTool-傻瓜管理器.zip` 是同一份构建，解压后目录都是 `opensteamtool-manager`。
 - 查看/审阅本目录全部源码：分支 [`feat/gui-manager-zh`](https://github.com/super-lsp/OpenSteamTool/tree/feat/gui-manager-zh)，路径 `tools/manager-zh/`。
 - `payload/` 是已经自构建并实测的 OpenSteamTool 1.5.8 文件与三元适配缓存；构建好的 ZIP 是给普通玩家直接解压双击的完整发行包，不把运行日志或任何个人机器状态打进包里。
 - 上游 C++ 核心仍按仓库原有 `build.bat` / CMake 构建；本目录仅新增中文图形管理器，不修改 `src/` 核心源码。
